@@ -1,0 +1,9 @@
+CONCEPT EVALUATIONAND PRODUCT ARCHITECTURE
+
+Assign weights to the objects:
+| Objectives | weightes|
+| Safety | 9 |
+| Ease of use | 7 |
+| Use of standard parts | 6 |
+| cost | 5 |
+| Machine performance | 8 |  
