@@ -1,6 +1,6 @@
 1. BILL OF THE MATERIAL (BOM)
 
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo02/assets/145955415/d7ffbff5-7303-4479-a3b9-de46173ce3ac)
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo02/assets/145955415/1df0c220-17c8-4a13-9323-34cdbedf6676)
 
 2 Circuit Diagram
 
