@@ -14,10 +14,10 @@ PUGH CHART for 4 Alternative Design:
  |Ease of use|8|Datum |    |      |    |      |
  |Machine performance |7  |Datum|    |    |    |     |     |
  |Use of standard parts |6|Datum|  |     |     |      |
- |Cost | 5 |Datum |   |    |   |      |
- |Score(+) |   |  0  |     |    |  |    | 
+ |Cost | 5 |Datum |   |    |   |      |    |
+ |Score(+) |   |  0  |     |    |    |     
  |Score(-) |     |  0  |      |     |    |
- |Total |    |  0 |    |    |   |    |
+ |Total |    |  0 |    |    |    |     |
  
 
 
