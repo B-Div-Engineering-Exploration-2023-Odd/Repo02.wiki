@@ -10,14 +10,14 @@ Assign weights to the objects:
 
 PUGH CHART for 4 Alternative Design:
  |Design Objectives|Weights |Design 1 | Design 2 | Design 3 | Design 4| design 5|
- |Safety|9|Datum|   ++  |       |      |       |   ++   |
- |Ease of use|8|Datum |   + |      |     |      |   +   |
- |Machine performance |7  |Datum|  -  |     |     |     |    + |
- |Use of standard parts |6|Datum|   ++  |     |     |      |  ++   |
- |Cost | 5 |Datum |   +  |     |     |      |   +  |
- |Score(+) | 43   |  0  |     |     |   50   |     
- |Score(-) |  7   |  0  |      |     |   ___  |
- |Total | 36   |   0 |    |     |  50   |     
+ |Safety|9|Datum|   ++  |       |      |  ++     |   
+ |Ease of use|8|Datum |   + |      |     |  +    |   
+ |Machine performance |7  |Datum|  -  |     |     |   +  |   
+ |Use of standard parts |6|Datum|   ++  |     |     |  ++    |  
+ |Cost | 5 |Datum |   +  |     |     |   +   |   
+ |Score(+) | 43   |  0  |     |     |     |  50   |   
+ |Score(-) |  7   |  0  |      |     |    | ___    |
+ |Total | 36   |   0 |    |     |     |   50   |  
  
 
 
