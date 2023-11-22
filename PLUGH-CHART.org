@@ -25,19 +25,24 @@ JUSTIFICATION FOR THE SCORE GIVEN:
 |Design Number | Objective | Score Allocated  | Justification for the Score     |
 |    1   |  Safety | 6  |Absolutely basic |
 ||   Ease of use | 5   | There no complexity in operating   |
-|    |portability |7   | Easy to carry    |
-|     | cost | 8  |Affordable |
+|    |portability |7   | easy lifting   |
+|     | cost | 8  |affordable |
 |     | Maintainance |  5   | best operational condition with easy portability     |
-|  2   |Safety|   |  |
-|  | Ease of use |   |  |
-|   | portability | | |
-|   |cost | |  |
-|   | Maintainance | |  |
-| 3  | Saftey | |   |
-|  | Ease of use |  | |
-|  | portability | | |
-|   | maintainance | | |
-|  4 | Safety | | |
-|  | Ease of use | | |
-|   | portability |  |  |
-|   |cost  | | |
+|  2   |Safety|   | Absolutely basic |
+|  | Ease of use |   | okay with operating  |
+|   | portability | |  fixed|
+|   |cost | | quite costly |
+|   | Maintainance | | not that good  |
+| 3  | Saftey | |  Absolutely basic |
+|  | Ease of use |  | good with operatance|
+|  | portability | | easy to carry |
+|   | maintainance | |quite good  |
+|  4 | Safety | | good with safety maintainces|
+|  | Ease of use | | good with operatance|
+|   | portability |  | easy to carry |
+|   |cost  | |affordable |
+   5 |safety|  | absolutely basic  |
+     |ease of use | |There no complexity in operating |
+      |portability| | easy lifting|
+      |maintainance| |best operational condition with easy portability |
+      |cost |  |affordable |
