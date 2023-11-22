@@ -9,7 +9,7 @@ Assign weights to the objects:
 | Machine performance | 8 |
 
 PUGH CHART for 4 Alternative Design:
- |Design Objectives|Weights |Design 1 | Design 2 | Design 3 | Design 4| design 5
+ |Design Objectives|Weights |Design 1 | Design 2 | Design 3 | Design 4| design 5|
  |Safety|9|Datum|     |       |      |       |      |
  |Ease of use|8|Datum |    |      |    |      |
  |Machine performance |7  |Datum|    |    |    |     |     |
