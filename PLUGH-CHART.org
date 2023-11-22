@@ -46,3 +46,4 @@ JUSTIFICATION FOR THE SCORE GIVEN:
 |      |portability|7 | easy lifting|
 |      |maintainance|8 |best operational condition with easy portability |
 |      |cost | 8 |affordable |
+
