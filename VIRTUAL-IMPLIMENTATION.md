@@ -6,6 +6,5 @@
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo02/assets/145955415/1e195685-2e43-47dd-9578-8ac165e7d548)
 
-3.Flow chart
 
 
