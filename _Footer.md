@@ -124,6 +124,9 @@
            factor of safety=torque*1.5
                            =35.13*1.5
                            =52.695 Nm
+
+  Dc motor is 12v
+  rpm=3.5
                
 
 
