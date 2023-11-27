@@ -32,10 +32,7 @@
      r=3mm
      h=5mm
      
-            volume of the cylinder=3.142*r*r*h
-                                  =3.142*3*3*5
-                                  =141.398*-9pow(10)
-
+           c
                density=1180kg/m3
 
                  mass=density*volume
@@ -82,6 +79,57 @@
                            total mass=mass of the cube+mass of the stem+mass of the petal
                                      =3672928180.108*(10)-9
                                      =3.67292180108
+
+
+  1. dimensions of the petal
+    r=3cm
+
+        volume of the petal=3.142*R
+                           =3.142*6.5
+                           =20.423*10^-6 m^3
+
+                   density=1180kg/m^3
+
+                    mass=density*volume
+                        =1180*20.423*10^-6
+                        =24099.14*10^-6 kg
+
+  2. dimensions of the stem
+   r=3cm
+   h=5cm
+
+         volume of the cylinder=3.142*r*r*h
+                              =3.142*3*3*5
+                              =141.398*10^-6 m^3
+
+               density=1180kg/m^3
+
+              mass=density*volume
+                  =1180*141.398*10^-6 
+                  =166849.64*10^-6 kg
+
+            total mass= mass of the petal +mass of the stem
+                      =(24099.14+166849.14)*10^-6
+                      =190948.28*10^-6 kg
+                      =1.90 kg
+
+             force=mass*gravity
+                  =1.90*9.81
+                  =11.71 N
+
+            torque=force*radious
+                  =11.71*3
+                  =35.13 Nm
+
+           factor of safety=torque*1.5
+                           =35.13*1.5
+                           =52.695 Nm
+               
+
+
+    
+     
+
          
                    
                                            
